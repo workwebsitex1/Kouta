@@ -843,6 +843,34 @@ footer .phones a:hover { background: var(--yellow); color: var(--ink); }
   font-size: 0.82rem;
   opacity: 0.78;
 }
+.dev-mark {
+  margin-top: 18px;
+  padding-top: 14px;
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 6px 10px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.78);
+}
+.dev-mark a {
+  color: var(--yellow);
+  font-weight: 900;
+  direction: ltr;
+  unicode-bidi: isolate;
+  padding: 2px 10px;
+  border-radius: 99px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 230, 0, 0.35);
+  transition: background 0.16s, color 0.16s;
+}
+.dev-mark a:hover {
+  background: var(--yellow);
+  color: var(--ink);
+}
 
 /* ===== Floating Cart Bar ===== */
 .bar {
@@ -1127,6 +1155,10 @@ form .btn { width: 100%; }
       <a href="tel:01155143000">01155143000</a>
     </div>
     <div class="footer-copy">© Kouta — عند قوطة كل حاجة مظبوطة</div>
+    <div class="dev-mark">
+      <span>عايز موقع لمشروعك؟ تواصل مع المطور:</span>
+      <a href="https://wa.me/201007269417" target="_blank" rel="noopener">01007269417</a>
+    </div>
   </div>
 </footer>
 
